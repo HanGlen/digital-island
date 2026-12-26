@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#8fd0de" />
+    <title>数字岛屿</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏝️</text></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view" aria-label="数字岛屿"></canvas>
+
+    <form id="welcome">
+      <h1>数字岛屿</h1>
+      <p>一座大家一起建的岛。</p>
+      <label for="name">怎么称呼你</label>
+      <input id="name" maxlength="12" autocomplete="nickname" placeholder="岛民" />
+      <fieldset id="shirts"><legend>挑件衣服</legend></fieldset>
+      <button type="submit">上岛</button>
+    </form>
+
+    <div id="hud" hidden>
+      <div id="online" role="status"></div>
+      <div id="help">WASD 走动 · Shift 跑 · 空格跳 · 拖动转视角</div>
+      <div id="stick"><i></i></div>
+      <div id="actions">
+        <button type="button" data-action="wave">挥手<kbd>E</kbd></button>
+        <button type="button" data-action="sit">坐下<kbd>C</kbd></button>
+        <button type="button" data-action="jump">跳</button>
+      </div>
+    </div>
+    <div id="notice" role="alert" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
